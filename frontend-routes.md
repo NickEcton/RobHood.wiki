@@ -18,11 +18,11 @@ The following routes, defined in App, will render components between NavBar and 
    + SessionForm
 + /assets/:assetId
    + AssetShow
-+ /users/:userId
-   + ProfileComponent
-   + PortfolioComponent
-      + PortfolioIndex
-+ /orders/new
    + OrderForm
++ /users/:userId
+   + WatchlistComponent
+   + PortfolioComponent
+      + PortfolioSnapshot
+   + NewsComponent
 + /portfolios/:portfolioId
    + portfolioShow
