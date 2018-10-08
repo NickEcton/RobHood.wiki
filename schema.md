@@ -23,6 +23,7 @@
 `user_id` | integer | 
 `company name` | string| not null, unique 
 `ticker symbol` | string| not null, unique, indexed 
+`description` | text | not null
 
 + `user_id` references users
 + index on `ticker symbol, unique: true`
