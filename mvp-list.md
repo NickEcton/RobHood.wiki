@@ -1,5 +1,7 @@
 # Minimum Viable Product (MVP) Checklist
 
+RobHood, a RobinHood clone, is a stock trading platform that allows for free regular and options trading for all users, regardless of portfolio value.
+
 + A production README
 + Hosting on Heroku
 + New account creation, login, and guest/demo login (Secure)
