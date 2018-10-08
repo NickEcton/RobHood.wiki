@@ -20,6 +20,7 @@ The following routes, defined in App, will render components between NavBar and 
    + AssetShow
 + /users/:userId
    + ProfileComponent
+   + PortfolioComponent
       + PortfolioIndex
 + /orders/new
    + OrderForm
