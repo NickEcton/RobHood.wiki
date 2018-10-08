@@ -1,31 +1,27 @@
 # Frontend Routes
 Our components are organized as follows:
 
-Root
-+ App
-   + NavBar
-   + (main component goes here)
-   + Footer
++ Root
+   + App
+      + NavBar
+      + (main component goes here)
+      + Footer
 
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
 + /
-   + Splash
+   + main
 + /login
    + SessionForm
 + /signup
    + SessionForm
-+ /feed
-   + ChirpIndex
-   + ChirpIndexItem
++ /assets/:assetId
+   + AssetShow
 + /users/:userId
    + ProfileComponent
-   + ChirpIndex
-   + ChirpIndexItem
-+ /chirps/new
-   + ChirpForm
-+ /chirps/:chirpId
-   + ChirpShow
-+ /chirps/:chirpId/edit
-   + ChirpForm
+      + PortfolioIndex
++ /orders/new
+   + OrderForm
++ /portfolios/:portfolioId
+   + portfolioShow
