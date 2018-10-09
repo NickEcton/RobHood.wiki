@@ -19,7 +19,7 @@
 + GET /api/portfolios/:id - returns portfolio
 + PATCH /api/portfolios/:id - edit a portfolio
 ### `orders`
-+ POST /api/chirps/:portfolio_id/orders - instantiates transaction
++ POST /api/portfolios/:portfolio_id/orders - instantiates transaction
 ### `assets`
 + GET /api/assets - returns relevant assets (filtered by data/params)
 + GET /api/assets/:id - returns an asset
