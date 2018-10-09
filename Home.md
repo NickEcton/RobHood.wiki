@@ -8,5 +8,5 @@ Welcome to the RobHood wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes)
-+ [Wireframes](backend-routes)
++ [Backend Routes](backend-routes)
 
