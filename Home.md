@@ -2,7 +2,7 @@ Welcome to the RobHood wiki!
 
 # RobHood Proposal
 
-[RobHood Heroku]()
+[RobHood Heroku](https://rob-hood.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
